@@ -41,7 +41,11 @@ input{
     border-bottom: 1px solid rgba(0, 128, 0, 0.8);
 }
 
-button#submit{
+input:focus{
+   box-shadow: 0px 0px 4px rgba(0, 128, 0, 0.8);
+}
+
+button#submit, button#refresh{
     padding: 1.3rem;
     margin: 1rem 0 0 0;
     background: transparent;
@@ -52,7 +56,7 @@ button#submit{
     border: 1px solid green;
     transition: 0.3s;
 }
-button#submit:hover{
+button#submit:hover, button#refresh:hover{
     border: 1px solid green;
     background: green;
     color: #000;
