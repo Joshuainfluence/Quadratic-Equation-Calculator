@@ -40,11 +40,18 @@ input{
     font-size: 1.1rem;
 }
 
-input[type="submit"]{
+button#submit{
+    padding: 1.3rem;
+    margin: 1rem 0 0 0;
+    background: transparent;
+    outline: none;
+    border: none;
+    color: green;
+    font-size: 1.1rem;
     border: 1px solid green;
     transition: 0.3s;
 }
-input[type="submit"]:hover{
+button#submit:hover{
     border: 1px solid green;
     background: green;
     color: #000;
